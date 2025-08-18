@@ -1,0 +1,27 @@
+@import "tailwindcss";
+@tailwind utilities;
+@tailwind base;
+@tailwind components;
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0; /* Removes default margin */
+  padding: 0 1rem; /* Optional horizontal padding (adjust as needed) */
+  max-width: 1440px; /* Prevents ultra-wide content stretch */
+  margin-left: auto; /* Centers the page */
+  margin-right: auto;
+}
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
