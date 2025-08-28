@@ -2,9 +2,11 @@
 @tailwind utilities;
 @tailwind base;
 @tailwind components;
+
 html {
   scroll-behavior: smooth;
 }
+
 body {
   margin: 0; /* Removes default margin */
   padding: 0 1rem; /* Optional horizontal padding (adjust as needed) */
@@ -12,6 +14,8 @@ body {
   margin-left: auto; /* Centers the page */
   margin-right: auto;
 }
+
+/* Floating animation you already had */
 @keyframes float {
   0%,
   100% {
@@ -24,4 +28,32 @@ body {
 
 .animate-float {
   animation: float 3s ease-in-out infinite;
+}
+
+/* Typing effect */
+@keyframes typing {
+  from {
+    width: 0ch;
+  }
+  to {
+    width: 28ch; /* Adjust to match your text length */
+  }
+}
+
+@keyframes blink {
+  0%,
+  100% {
+    border-color: transparent;
+  }
+  50% {
+    border-color: black; /* Cursor color */
+  }
+}
+
+.animate-typing {
+  animation: typing 3s steps(28) forwards;
+}
+
+.animate-blink {
+  animation: blink 1s step-end infinite;
 }
